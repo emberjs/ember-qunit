@@ -1,18 +1,18 @@
 {
   "solution": {
     "ember-qunit": {
-      "impact": "patch",
-      "oldVersion": "9.2.1",
-      "newVersion": "9.2.2",
+      "impact": "minor",
+      "oldVersion": "9.2.2",
+      "newVersion": "9.3.0",
       "tagName": "latest",
       "constraints": [
         {
-          "impact": "patch",
-          "reason": "Appears in changelog section :bug: Bug Fix"
+          "impact": "minor",
+          "reason": "Appears in changelog section :rocket: Enhancement"
         }
       ],
       "pkgJSONPath": "./addon/package.json"
     }
   },
-  "description": "## Release (2026-12-08)\n\n* ember-qunit 9.2.2 (patch)\n\n#### :bug: Bug Fix\n* `ember-qunit`\n  * [#1211](https://github.com/emberjs/ember-qunit/pull/1211) Set devmode Timeout to Valid Value ([@jrjohnson](https://github.com/jrjohnson))\n\n#### Committers: 1\n- Jon Johnson ([@jrjohnson](https://github.com/jrjohnson))\n"
+  "description": "## Release (2026-12-08)\n\n* ember-qunit 9.3.0 (minor)\n\n#### :rocket: Enhancement\n* `ember-qunit`\n  * [#1213](https://github.com/emberjs/ember-qunit/pull/1213) Support the EMBER_DROP_CLASSIC_FEATURES build flag ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n\n#### Committers: 1\n- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))\n"
 }

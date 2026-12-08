@@ -2,6 +2,17 @@
 
 ## Release (2026-12-08)
 
+* ember-qunit 9.3.0 (minor)
+
+#### :rocket: Enhancement
+* `ember-qunit`
+  * [#1213](https://github.com/emberjs/ember-qunit/pull/1213) Support the EMBER_DROP_CLASSIC_FEATURES build flag ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+#### Committers: 1
+- @NullVoxPopuli's reduced-access machine account for AI usage ([@NullVoxPopuli-ai-agent](https://github.com/NullVoxPopuli-ai-agent))
+
+## Release (2026-12-08)
+
 * ember-qunit 9.2.2 (patch)
 
 #### :bug: Bug Fix
