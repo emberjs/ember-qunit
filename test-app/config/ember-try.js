@@ -108,6 +108,21 @@ module.exports = async function () {
         },
       },
       {
+        name: 'ember-alpha-drop-classic-features',
+        env: {
+          EMBER_DROP_CLASSIC_FEATURES: 'true',
+        },
+        npm: {
+          dependencies: {
+            'ember-auto-import': '^2.2.0',
+          },
+          devDependencies: {
+            'ember-source': 'alpha',
+            'ember-cli': '^6.10.0',
+          },
+        },
+      },
+      {
         name: 'qunit-3',
         npm: {
           devDependencies: {

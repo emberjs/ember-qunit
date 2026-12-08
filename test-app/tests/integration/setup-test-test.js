@@ -21,14 +21,19 @@ module('setupTest tests', function (hooks) {
   });
 
   test('can access a shared service instance', function (assert) {
-    this.owner.register('service:bar', class extends Service {});
+    this.owner.register(
+      'service:bar',
+      class extends Service {
+        someProp;
+      }
+    );
     this.owner.register(
       'service:foo',
       class extends Service {
         @injectService bar;
 
         someMethod() {
-          this.set('bar.someProp', 'derp');
+          this.bar.someProp = 'derp';
         }
       }
     );
@@ -36,10 +41,10 @@ module('setupTest tests', function (hooks) {
     let subject = this.owner.lookup('service:foo');
     let bar = this.owner.lookup('service:bar');
 
-    assert.notOk(bar.get('someProp'), 'precond - initially undefined');
+    assert.notOk(bar.someProp, 'precond - initially undefined');
 
     subject.someMethod();
 
-    assert.strictEqual(bar.get('someProp'), 'derp', 'property updated');
+    assert.strictEqual(bar.someProp, 'derp', 'property updated');
   });
 });
