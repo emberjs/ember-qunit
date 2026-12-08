@@ -2,8 +2,8 @@
   "solution": {
     "ember-qunit": {
       "impact": "patch",
-      "oldVersion": "9.2.0",
-      "newVersion": "9.2.1",
+      "oldVersion": "9.2.1",
+      "newVersion": "9.2.2",
       "tagName": "latest",
       "constraints": [
         {
@@ -14,5 +14,5 @@
       "pkgJSONPath": "./addon/package.json"
     }
   },
-  "description": "## Release (2026-11-17)\n\n* ember-qunit 9.2.1 (patch)\n\n#### :bug: Bug Fix\n* `ember-qunit`\n  * [#1209](https://github.com/emberjs/ember-qunit/pull/1209) `nocontainer` hides the test container but keeps it scaled to 640x384 ([@gitKrystan](https://github.com/gitKrystan))\n\n#### Committers: 1\n- Krystan HuffMenne ([@gitKrystan](https://github.com/gitKrystan))\n"
+  "description": "## Release (2026-12-08)\n\n* ember-qunit 9.2.2 (patch)\n\n#### :bug: Bug Fix\n* `ember-qunit`\n  * [#1211](https://github.com/emberjs/ember-qunit/pull/1211) Set devmode Timeout to Valid Value ([@jrjohnson](https://github.com/jrjohnson))\n\n#### Committers: 1\n- Jon Johnson ([@jrjohnson](https://github.com/jrjohnson))\n"
 }

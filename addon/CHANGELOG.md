@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-12-08)
+
+* ember-qunit 9.2.2 (patch)
+
+#### :bug: Bug Fix
+* `ember-qunit`
+  * [#1211](https://github.com/emberjs/ember-qunit/pull/1211) Set devmode Timeout to Valid Value ([@jrjohnson](https://github.com/jrjohnson))
+
+#### Committers: 1
+- Jon Johnson ([@jrjohnson](https://github.com/jrjohnson))
+
 ## Release (2026-11-17)
 
 * ember-qunit 9.2.1 (patch)
