@@ -6,11 +6,21 @@ const NATIVE_PROMISE = Promise;
 
 import { Promise } from 'rsvp';
 
+/**
+ * With the `EMBER_DROP_CLASSIC_FEATURES` build flag, the adapter is a
+ * plain class with no `create()`.
+ */
+function createAdapter() {
+  return typeof QUnitAdapter.create === 'function'
+    ? QUnitAdapter.create()
+    : new QUnitAdapter();
+}
+
 module('QUnitAdapter');
 
 test('asyncStart waits for asyncEnd to finish a test', function (assert) {
   assert.expect(1);
-  const adapter = QUnitAdapter.create();
+  const adapter = createAdapter();
 
   adapter.asyncStart();
   setTimeout(function () {
@@ -21,7 +31,7 @@ test('asyncStart waits for asyncEnd to finish a test', function (assert) {
 
 test('asyncStart waits for equal numbers of asyncEnd to finish a test', function (assert) {
   assert.expect(1);
-  const adapter = QUnitAdapter.create();
+  const adapter = createAdapter();
 
   adapter.asyncStart();
   adapter.asyncStart();
@@ -41,7 +51,8 @@ test('asyncStart should handle skipped tests that has no assert', function (asse
     },
   };
 
-  const adapter = QUnitAdapter.create({ qunit: FakeQUnitWithoutAssert });
+  const adapter = createAdapter();
+  adapter.qunit = FakeQUnitWithoutAssert;
 
   adapter.asyncStart();
   assert.strictEqual(adapter.doneCallbacks.length, 1);
@@ -54,7 +65,7 @@ test('asyncStart should handle skipped tests that has no assert', function (asse
 });
 
 module('QUnitAdapter - Balanced async with native Promise', function () {
-  const adapter = QUnitAdapter.create();
+  const adapter = createAdapter();
 
   test('asyncStart invoked', function (assert) {
     assert.expect(1);
@@ -75,7 +86,7 @@ module('QUnitAdapter - Balanced async with native Promise', function () {
 });
 
 module('QUnitAdapter - Balanced async with RSVP.Promise', function () {
-  const adapter = QUnitAdapter.create();
+  const adapter = createAdapter();
 
   test('asyncStart invoked', function (assert) {
     assert.expect(1);

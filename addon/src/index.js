@@ -129,7 +129,16 @@ export function startTests() {
    @method setupTestAdapter
  */
 export function setupTestAdapter() {
-  setAdapter(QUnitAdapter.create());
+  /**
+   * With the `EMBER_DROP_CLASSIC_FEATURES` build flag, the `TestAdapter`
+   * base is a plain class with no `create()`.
+   */
+  let adapter =
+    typeof QUnitAdapter.create === 'function'
+      ? QUnitAdapter.create()
+      : new QUnitAdapter();
+
+  setAdapter(adapter);
 }
 
 /**
